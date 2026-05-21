@@ -1,0 +1,6 @@
+{
+  "name": "Hydration by Activity Estimator",
+  "description": "Calculates exact water intake requirements for endurance athletes based on weight, exercise duration, and climate conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
